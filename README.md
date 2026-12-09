@@ -62,18 +62,13 @@ My focus is making complex UI, application state and server data manageable as s
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,redux&perline=6" alt="TypeScript, React, Next.js, Tailwind CSS, Vite, Redux" />
+<img src="./assets/toolkit-frontend.svg" width="49%" alt="Frontend architecture: React, TypeScript, Next.js, Tailwind CSS, Vite" />
+<img src="./assets/toolkit-state.svg" width="49%" alt="State and data: Zustand, TanStack Query, Redux Toolkit" />
 
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,postgres,docker,git&perline=6" alt=".NET, Node.js, Express, PostgreSQL, Docker, Git" />
+<img src="./assets/toolkit-quality.svg" width="49%" alt="Forms and quality: React Hook Form, Zod, Vitest, Playwright" />
+<img src="./assets/toolkit-backend.svg" width="49%" alt="Backend and infrastructure: ASP.NET Core, Express, PostgreSQL, Docker, Git" />
 
 </div>
-
-| Layer | Tools |
-| :--- | :--- |
-| Frontend architecture | React, TypeScript, Next.js, Tailwind CSS |
-| State & data | Zustand, TanStack Query, Redux Toolkit |
-| Forms & quality | React Hook Form, Zod, Vitest, Playwright |
-| Backend & infrastructure | ASP.NET Core, Express, PostgreSQL, Docker |
 
 ## 05 / Activity
 
