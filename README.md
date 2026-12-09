@@ -30,7 +30,7 @@ My focus is making complex UI, application state and server data manageable as s
 <img src="./assets/expertise-02.svg" width="49%" alt="Data-intensive UI: reusable tables, server-side pagination, sorting and filtering, nested columns and row actions" />
 
 
-<img src="./assets/expertise-03.svg" width="49%" alt="State and server data: query caching, targeted invalidation, typed APIs and persistent workspaces" />
+<img src="./assets/expertise-state-data.svg" width="49%" alt="State and server data: query caching, targeted invalidation, typed APIs and persistent workspaces" />
 <img src="./assets/expertise-04.svg" width="49%" alt="Frontend architecture: component composition, reusable abstractions, feature-oriented organization and RTL" />
 
 
