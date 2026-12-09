@@ -17,18 +17,28 @@ I'm a frontend engineer specializing in React, TypeScript and data-intensive web
 
 My focus is making complex UI, application state and server data manageable as software grows.
 
-[Explore my portfolio](https://mahdidelavar.ir) · [Read my technical articles](https://mahdidelavar.ir/articles)
+<div align="center">
+<a href="https://mahdidelavar.ir"><img src="./assets/link-portfolio.svg" width="46%" alt="Explore my portfolio" /></a>
+<a href="https://mahdidelavar.ir/articles"><img src="./assets/link-articles.svg" width="46%" alt="Read my technical articles" /></a>
+</div>
 
 ## 02 / What I engineer
 
-| Engineering area | Hands-on experience |
-| :--- | :--- |
-| **Complex forms** | Dynamic and dependent fields, reusable form components, nested data, schema-based validation, file uploads and asynchronous submissions. |
-| **Data-intensive interfaces** | Reusable client/server data tables, server-side pagination, sorting and filtering, nested columns, loading states and row-level actions. |
-| **State & server data** | Separating client and server state, query caching, targeted invalidation, typed API integration and persistent multi-tab workspaces. |
-| **Frontend architecture** | Component composition, reusable abstractions, feature-oriented organization, responsive RTL interfaces and consistent interaction patterns. |
-| **Business workflows** | Permission-aware interfaces, approval processes, document management and multi-step operations. |
-| **Full-stack development** | REST APIs, authentication, PostgreSQL, ASP.NET Core, Node.js and containerized deployments. |
+<div align="center">
+
+<img src="./assets/expertise-01.svg" width="49%" alt="Complex forms: dynamic and dependent fields, reusable forms, nested data, schema validation and uploads" />
+<img src="./assets/expertise-02.svg" width="49%" alt="Data-intensive UI: reusable tables, server-side pagination, sorting and filtering, nested columns and row actions" />
+
+
+<img src="./assets/expertise-03.svg" width="49%" alt="State and server data: query caching, targeted invalidation, typed APIs and persistent workspaces" />
+<img src="./assets/expertise-04.svg" width="49%" alt="Frontend architecture: component composition, reusable abstractions, feature-oriented organization and RTL" />
+
+
+<img src="./assets/expertise-05.svg" width="49%" alt="Business workflows: permissions, approvals, documents and multi-step operations" />
+<img src="./assets/expertise-06.svg" width="49%" alt="Full-stack development: REST APIs, authentication, PostgreSQL, ASP.NET Core, Node.js and Docker" />
+
+
+</div>
 
 ## 03 / Selected work
 
@@ -68,13 +78,10 @@ My focus is making complex UI, application state and server data manageable as s
 ## 05 / Activity
 
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=mahdidelavarz&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;color=6ee7d8&amp;line=8b9cff&amp;point=6ee7d8" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahdidelavarz&amp;theme=github-light&amp;hide_border=true&amp;area=true&amp;color=147d75&amp;line=4457a5&amp;point=147d75" alt="GitHub contribution activity graph" />
-</picture>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahdidelavarz&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdidelavarz&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;langs_count=6" alt="Repository language breakdown" />
+<a href="https://github.com/mahdidelavarz#contribution-activity"><img width="100%" src="./assets/activity.svg" alt="View live contribution activity on GitHub" /></a>
+
+[Contribution activity](https://github.com/mahdidelavarz#contribution-activity) · [Repositories](https://github.com/mahdidelavarz?tab=repositories)
 
 </div>
 
