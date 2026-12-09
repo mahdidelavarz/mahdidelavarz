@@ -13,21 +13,42 @@
 
 ## 01 / About me
 
-I'm a frontend engineer specializing in React, TypeScript and modern web development. I enjoy building intuitive interfaces, designing maintainable software and bringing ideas to life through full-stack projects.
+I'm a frontend engineer specializing in React, TypeScript and data-intensive web applications. I build interfaces for complex business processes, with hands-on experience in enterprise ERP development and independent full-stack products.
 
-My professional experience includes enterprise ERP development, alongside independent work on AI-powered productivity tools, knowledge management and e-commerce applications.
+My focus is making complex UI, application state and server data manageable as software grows.
 
 [Explore my portfolio](https://mahdidelavar.ir) · [Read my technical articles](https://mahdidelavar.ir/articles)
 
-## 02 / Selected work
+## 02 / What I engineer
 
-| Project | Engineering focus | Explore |
-| :--- | :--- | :--- |
-| **TidySense** | AI-assisted planning, scheduling and reconciliation. React, .NET 10, PostgreSQL. | [Source](https://github.com/mahdidelavarz/tidysense) · [Live](https://tidysense.ir) |
-| **NeoVault** | Self-hosted knowledge workspace, API client, encrypted vault and offline PWA. Next.js, Express, PostgreSQL. | [Source](https://github.com/mahdidelavarz/neovault) · [Live](https://neovault.ir) |
-| **AranazShop** | Persian e-commerce storefront and administration. Next.js, Supabase, TanStack Query. | [Source](https://github.com/mahdidelavarz/nazishop) · [Live](https://aranazshop.ir) |
+| Engineering area | Hands-on experience |
+| :--- | :--- |
+| **Complex forms** | Dynamic and dependent fields, reusable form components, nested data, schema-based validation, file uploads and asynchronous submissions. |
+| **Data-intensive interfaces** | Reusable client/server data tables, server-side pagination, sorting and filtering, nested columns, loading states and row-level actions. |
+| **State & server data** | Separating client and server state, query caching, targeted invalidation, typed API integration and persistent multi-tab workspaces. |
+| **Frontend architecture** | Component composition, reusable abstractions, feature-oriented organization, responsive RTL interfaces and consistent interaction patterns. |
+| **Business workflows** | Permission-aware interfaces, approval processes, document management and multi-step operations. |
+| **Full-stack development** | REST APIs, authentication, PostgreSQL, ASP.NET Core, Node.js and containerized deployments. |
 
-## 03 / Engineering toolkit
+## 03 / Selected work
+
+<div align="center">
+
+<a href="https://github.com/mahdidelavarz/tidysense"><img src="./assets/project-tidysense.svg" width="100%" alt="TidySense — AI-assisted planning and scheduling, React, .NET 10 and PostgreSQL" /></a>
+
+[Source code](https://github.com/mahdidelavarz/tidysense) · [Live application](https://tidysense.ir)
+
+<a href="https://github.com/mahdidelavarz/neovault"><img src="./assets/project-neovault.svg" width="100%" alt="NeoVault — self-hosted knowledge workspace, encrypted vault and offline PWA" /></a>
+
+[Source code](https://github.com/mahdidelavarz/neovault) · [Live application](https://neovault.ir)
+
+<a href="https://github.com/mahdidelavarz/nazishop"><img src="./assets/project-aranazshop.svg" width="100%" alt="AranazShop — Persian e-commerce storefront and administration" /></a>
+
+[Source code](https://github.com/mahdidelavarz/nazishop) · [Live application](https://aranazshop.ir)
+
+</div>
+
+## 04 / Engineering toolkit
 
 <div align="center">
 
@@ -44,7 +65,7 @@ My professional experience includes enterprise ERP development, alongside indepe
 | Forms & quality | React Hook Form, Zod, Vitest, Playwright |
 | Backend & infrastructure | ASP.NET Core, Express, PostgreSQL, Docker |
 
-## 04 / Activity
+## 05 / Activity
 
 <div align="center">
 <picture>
@@ -57,7 +78,7 @@ My professional experience includes enterprise ERP development, alongside indepe
 
 </div>
 
-## 05 / What's next
+## 06 / What's next
 
 Exploring frontend architecture, software testing and maintainable product engineering. Writing about software development and building independent products.
 
