@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/engineering-banner.svg" width="100%" alt="Mahdi Delavar — Frontend Engineer, ERP Systems" />
+<img src="./assets/engineering-banner.svg" width="100%" alt="Mahdi Delavar — Frontend Engineer & Full-Stack Projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1600&color=46B8AE&center=true&vCenter=true&width=460&lines=Building+scalable+frontend+systems;Turning+complex+workflows+into+clear+UI;Engineering+products%2C+not+just+pages" alt="Building scalable frontend systems" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1600&color=46B8AE&center=true&vCenter=true&width=460&lines=Building+modern+web+applications;From+frontend+to+full-stack+products;Clean+code.+Thoughtful+interfaces." alt="Building scalable frontend systems" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-4457A5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahdidelavar.ir)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahdi-delavar-5338ba280/)
@@ -11,23 +11,13 @@
 
 </div>
 
-## 01 / Engineering in practice
+## 01 / About me
 
-I'm a frontend engineer building data-heavy business applications. Since 2024, I've been developing a React and TypeScript ERP for PETCO, a pump and turbine manufacturer. My focus is reusable architecture, predictable state, and interfaces that make complex business processes manageable.
+I'm a frontend engineer specializing in React, TypeScript and modern web development. I enjoy building intuitive interfaces, designing maintainable software and bringing ideas to life through full-stack projects.
 
-<div align="center">
+My professional experience includes enterprise ERP development, alongside independent work on AI-powered productivity tools, knowledge management and e-commerce applications.
 
-| ERP application | PageShell adoption | Code size reduction |
-| :---: | :---: | :---: |
-| **~80 pages** | **57 pages** | **60%** |
-
-</div>
-
-- **PageShell:** Factory-based page architecture with reusable plugins for files, signatures, reporting and nested pages.
-- **Data infrastructure:** Shared client/server tables, pagination, sorting and filtering.
-- **Application workspace:** Multi-tab navigation, reusable forms and approval workflows.
-
-[Explore my documented ERP engineering history](https://github.com/mahdidelavarz/ERP-dev-history) · [Read my technical articles](https://mahdidelavar.ir/articles)
+[Explore my portfolio](https://mahdidelavar.ir) · [Read my technical articles](https://mahdidelavar.ir/articles)
 
 ## 02 / Selected work
 
@@ -35,7 +25,6 @@ I'm a frontend engineer building data-heavy business applications. Since 2024, I
 | :--- | :--- | :--- |
 | **TidySense** | AI-assisted planning, scheduling and reconciliation. React, .NET 10, PostgreSQL. | [Source](https://github.com/mahdidelavarz/tidysense) · [Live](https://tidysense.ir) |
 | **NeoVault** | Self-hosted knowledge workspace, API client, encrypted vault and offline PWA. Next.js, Express, PostgreSQL. | [Source](https://github.com/mahdidelavarz/neovault) · [Live](https://neovault.ir) |
-| **ERP Dev History** | Evidence-based documentation of frontend engineering decisions and implementation history. | [Documentation](https://github.com/mahdidelavarz/ERP-dev-history) |
 | **AranazShop** | Persian e-commerce storefront and administration. Next.js, Supabase, TanStack Query. | [Source](https://github.com/mahdidelavarz/nazishop) · [Live](https://aranazshop.ir) |
 
 ## 03 / Engineering toolkit
@@ -70,7 +59,7 @@ I'm a frontend engineer building data-heavy business applications. Since 2024, I
 
 ## 05 / What's next
 
-Exploring frontend architecture, software testing and maintainable product engineering. Writing about lessons from real-world ERP development and building independent software products.
+Exploring frontend architecture, software testing and maintainable product engineering. Writing about software development and building independent products.
 
 **Open to frontend engineering roles and remote collaborations.** Based in Tabriz, Iran.
 
